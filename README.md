@@ -11,9 +11,28 @@ La solución está estructurada siguiendo los principios de Clean Architecture y
 - **RestaurantReservation.Tests**: Pruebas unitarias con xUnit.
 - **RestaurantReservation.Api**: API REST con ASP.NET Core Minimal API.
 
-## Cómo Ejecutar el Proyecto
+## Cómo Abrir y Ejecutar el Proyecto
 
-### Ejecutar la API
+### Abrir el Proyecto en Visual Studio
+
+1. Abrir Visual Studio
+2. Seleccionar "Abrir un proyecto o una solución"
+3. Navegar hasta la carpeta del proyecto y seleccionar el archivo `RestaurantReservation.sln`
+4. Una vez abierto, puedes:
+   - Ejecutar la API haciendo clic derecho en el proyecto `RestaurantReservation.Api` y seleccionando "Establecer como proyecto de inicio", luego presionar F5 o el botón "Iniciar"
+   - Ejecutar las pruebas abriendo el Explorador de pruebas (Prueba > Explorador de pruebas) y haciendo clic en "Ejecutar todas las pruebas"
+
+### Abrir el Proyecto en Visual Studio Code
+
+1. Abrir Visual Studio Code
+2. Seleccionar "Archivo > Abrir carpeta..."
+3. Navegar y seleccionar la carpeta raíz del proyecto `RestaurantReservationSystem`
+4. Instalar las extensiones recomendadas:
+   - C# Dev Kit
+   - .NET Core Test Explorer
+5. Para ejecutar la API o las pruebas, puedes usar el terminal integrado:
+
+### Ejecutar la API desde la Línea de Comandos
 
 ```
 cd RestaurantReservationSystem
@@ -23,7 +42,7 @@ dotnet run --urls=http://localhost:7000
 
 La API estará disponible en `http://localhost:7000` y la documentación Swagger en `http://localhost:7000/swagger`.
 
-### Ejecutar los Tests
+### Ejecutar los Tests desde la Línea de Comandos
 
 ```
 cd RestaurantReservationSystem
